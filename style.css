@@ -1,0 +1,121 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto&display=swap");
+* {
+    box-sizing: border-box;
+}
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 10rem;
+    background-color: #f7f8fc;
+    font-family: "Roboto", sans-serif;
+    color: #10182f;
+}
+.container {
+    width: 85%;
+    margin: auto;
+}
+.wrap {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.card {
+    margin: 10px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    width: 300px;
+}
+.card-header img {
+    width: 100%;
+    height: 350px;
+    object-fit: contain;
+}
+.card-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 20px;
+    min-height: 250px;
+}
+.tag {
+    background: #cccccc;
+    border-radius: 50px;
+    font-size: 12px;
+    margin: 0;
+    color: #fff;
+    padding: 2px 10px;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+.tag-teal {
+    background-color: #47bcd4;
+}
+.tag-purple {
+    background-color: #5e76bf;
+}
+.tag-pink {
+    background-color: #cd5b9f;
+}
+.card-body h4 {
+    font-size: 20px;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+.card-body p {
+    font-size: 13px;
+    margin: 0 0 40px;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+.btn {
+    width: 100%;
+}
+.btn button {
+    background-color: green;
+    width: 100%;
+    padding: 10px 15px;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    transition: 300ms;
+}
+.btn button:hover {
+    cursor: pointer;
+    background: rgba(0, 128, 0, 0.625);
+}
+
+.wrapper{
+    display: flex;
+    gap: 100px;
+    width: 80%;
+    align-items: center;
+    margin: auto;
+}
+
+.wrapper .left img{
+    width: 500px;
+    height: 500px;
+    object-fit: contain;
+}
+.main{
+    width: 100%;
+}
+.backmain{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: translate(100px);
+    color: white;
+    text-decoration: none;
+    background-color: rgb(255, 0, 0);
+    padding: 10px;
+    border-radius: 10px;
+}
