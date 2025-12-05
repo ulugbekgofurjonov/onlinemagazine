@@ -1,0 +1,1 @@
+This project is a Frontend Online Magazine built using Fake Store API. The website displays various articles/products just like an online magazine, giving users the ability to browse, explore categories, and read detailed information in a modern and responsive layout.
